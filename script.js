@@ -1,5 +1,5 @@
-const CLOUD_NAME = "OmarCruz";
-const UPLOAD_PRESET = "daee5x4fc";
+const CLOUD_NAME = "daee5x4fc";
+const UPLOAD_PRESET = "OmarCruz";
 
 const fileInput = document.querySelector('#fileInput');
 const btnUpload = document.querySelector('#btnUpload');
@@ -62,4 +62,5 @@ btnUpload.addEventListener('click', () => {
         statusLabel.classList.remove('loading');
         btnUpload.disabled = false;
     });
+
 });
